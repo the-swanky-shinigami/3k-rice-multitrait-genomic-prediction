@@ -1,6 +1,6 @@
 # 3K Rice Multitrait Genomic Prediction
 
-[![DOI](https://img.shields.io/badge/DOI-10.21203%2Frs.3.rs--10466317%2Fv1-blue.svg)](https://doi.org/10.5281/zenodo.23971285)
+[![DOI](https://img.shields.io/badge/DOI-10.21203%2Frs.3.rs--10466317%2Fv1-blue.svg)](https://doi.org/10.5281/zenodo.25476792)
 
 This repository contains the source code and selected data-processing resources accompanying the study:
 
@@ -120,7 +120,7 @@ If you use this repository in your research, please cite the associated publicat
 
 [The final published article citation and DOI will be mentioned here when available.]
 
-For software citation, please also cite the archived repository release and its DOI which is available through Zenodo: https://doi.org/10.5281/zenodo.23971285
+For software citation, please also cite the archived repository release and its DOI which is available through Zenodo: https://doi.org/10.5281/zenodo.25476792
 
 ## License
 
